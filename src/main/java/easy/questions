@@ -1,0 +1,22 @@
+1. JDBC — Java API для работы с реляционными БД через драйвер и SQL. JPA (Jakarta Persistence) —
+   спецификация отображения Java-объектов и управления их состоянием. ORM — сам подход к
+   отображению объектов в таблицы. Hibernate ORM — реализация JPA со своим API Session.
+   JdbcTemplate упрощает выполнение SQL и закрывает JDBC-ресурсы. CRUD: создание, чтение,
+   изменение, удаление.
+2. Реализации JPA: Hibernate ORM, EclipseLink, Apache OpenJPA.
+3. @Entity указывает, что класс является сохраняемой сущностью и управляется JPA.
+   Ему нужен первичный ключ.
+4. @Temporal уточняет DATE, TIME или TIMESTAMP для старых типов Date и Calendar.
+   Для java.time используется прямое отображение. @Table можно опустить, когда подходят
+   стандартные имя таблицы и схема и не нужны дополнительные настройки.
+5. Связи: @OneToOne, @OneToMany, @ManyToOne и @ManyToMany. mappedBy указывает поле владельца.
+6. @MappedSuperclass передаёт поля подклассам, но сам базовый класс не является сущностью.
+   Другой вариант — пометить базовый класс @Entity и настроить стратегию наследования.
+7. SINGLE_TABLE хранит иерархию в одной таблице; JOINED — в связанных таблицах;
+   TABLE_PER_CLASS — в отдельных таблицах конкретных классов.
+8. Формулировка просит many-to-many, поэтому Department.employees хранит таблицу связей,
+   а Employee.departments использует mappedBy = "employees". Если каждому сотруднику
+   положен только один отдел, тогда Employee.department остаётся @ManyToOne, а на
+   Department.employees ставят @OneToMany(mappedBy = "department").
+
+Документация: https://docs.spring.io/spring-data/jpa/reference/repositories/query-methods-details.html

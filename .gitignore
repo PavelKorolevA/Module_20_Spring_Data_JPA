@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+*.iml
+build/
+out/
+.env
+*.mv.db
+*.trace.db
+.DS_Store
