@@ -1,6 +1,6 @@
-package course.db.repository;
+package course.db.hard.repository;
 
-import course.db.model.Account;
+import course.db.middle.model.Account;
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 

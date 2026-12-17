@@ -1,7 +1,7 @@
-package course.db;
+package course.db.easy;
 
-import course.db.model.Department;
-import course.db.model.Employee;
+import course.db.easy.model.Department;
+import course.db.easy.model.Employee;
 import jakarta.persistence.EntityManager;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

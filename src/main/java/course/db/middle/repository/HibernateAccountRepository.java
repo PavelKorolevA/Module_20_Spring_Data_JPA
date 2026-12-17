@@ -1,6 +1,6 @@
-package course.db.repository;
+package course.db.middle.repository;
 
-import course.db.model.Account;
+import course.db.middle.model.Account;
 import jakarta.persistence.EntityManager;
 import java.util.Optional;
 import org.hibernate.Session;

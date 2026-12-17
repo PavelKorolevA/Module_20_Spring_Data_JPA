@@ -1,4 +1,4 @@
-package course.db.controller;
+package course.db.shared;
 
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;

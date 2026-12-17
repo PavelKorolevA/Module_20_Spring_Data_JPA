@@ -1,8 +1,8 @@
-package course.db.service;
+package course.db.middle.service;
 
-import course.db.model.Person;
-import course.db.model.SocialNetwork;
-import course.db.repository.PersonJpaRepository;
+import course.db.middle.model.Person;
+import course.db.middle.model.SocialNetwork;
+import course.db.middle.repository.PersonJpaRepository;
 import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;

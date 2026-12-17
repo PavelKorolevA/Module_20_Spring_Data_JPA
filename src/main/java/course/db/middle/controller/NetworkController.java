@@ -1,6 +1,6 @@
-package course.db.controller;
+package course.db.middle.controller;
 
-import course.db.service.NetworkService;
+import course.db.middle.service.NetworkService;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

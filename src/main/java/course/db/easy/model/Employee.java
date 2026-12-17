@@ -1,4 +1,4 @@
-package course.db.model;
+package course.db.easy.model;
 
 import jakarta.persistence.*;
 import java.util.LinkedHashSet;
